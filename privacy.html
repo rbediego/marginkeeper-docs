@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MarginKeeper — Privacy Policy</title>
+  <style>
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#eef5ff;color:#111827;line-height:1.65}
+    .wrap{max-width:860px;margin:28px auto;padding:0 18px}
+    .hero{background:linear-gradient(120deg,#0f3fa8,#1282a2);color:#fff;padding:24px 28px;border-radius:18px;display:flex;align-items:center;gap:16px}
+    .badge{width:46px;height:46px;border-radius:12px;background:#10b981;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+    .card{background:#fff;border-radius:16px;padding:28px;margin-top:18px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+    h1{margin:0;font-size:22px} h2{margin-top:22px;font-size:18px;color:#0f3fa8}
+    .sub{opacity:.9;font-size:14px;margin-top:4px}
+    nav{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:#0f3fa8;text-decoration:none;font-weight:600;background:#fff;padding:8px 14px;border-radius:999px;font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badge">MK</div>
+      <div>
+        <h1>MarginKeeper — Privacy Policy</h1>
+        <div class="sub">Last updated: December 20, 2026 · MarginKeeper Labs</div>
+      </div>
+    </header>
+    <nav>
+      <a href="index.html">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support &amp; FAQ</a>
+    </nav>
+    <main class="card">
+      <h2>1. Overview</h2>
+      <p>MarginKeeper ("the App") provides net-margin protection, discount stacking guardrails, and promotional collision scanning for merchants. This Privacy Policy explains how MarginKeeper Labs collects, uses, and protects store information when you install or use the App.</p>
+      <h2>2. Information We Collect</h2>
+      <ul>
+        <li><strong>Store &amp; Catalog Metadata:</strong> Store domain, product variant IDs, SKUs, selling prices, compare-at prices, product weights, and Cost of Goods Sold (unit cost) to compute net margin.</li>
+        <li><strong>Discount &amp; Validation Rules:</strong> Active discount settings and your custom MarginKeeper rules stored in app metafields and our encrypted PostgreSQL database.</li>
+        <li><strong>No Customer PII Stored:</strong> MarginKeeper does <strong>not</strong> collect or store customer names, emails, home addresses, phone numbers, or payment card numbers. Checkout evaluations run ephemerally inside native WebAssembly Functions.</li>
+      </ul>
+      <h2>3. How We Use Information</h2>
+      <ul>
+        <li>Synchronize variant unit costs to app-owned metafields for real-time checkout protection.</li>
+        <li>Evaluate cart net margins and prevent unintended below-cost discount stacking.</li>
+        <li>Display promotional collision alerts and aggregate protected-profit metrics inside your store admin.</li>
+      </ul>
+      <h2>4. Data Sharing &amp; Retention</h2>
+      <p>We never sell, rent, or share merchant data with third-party advertisers. Store configuration data is retained only while MarginKeeper is installed. Upon uninstall and receipt of the mandatory <code>shop/redact</code> compliance webhook, all stored sessions, rules, and audit logs for that store are permanently deleted.</p>
+      <h2>5. GDPR &amp; CCPA Compliance</h2>
+      <p>MarginKeeper implements all mandatory privacy webhooks (<code>customers/data_request</code>, <code>customers/redact</code>, and <code>shop/redact</code>). Merchants and customers may request data export or deletion at any time.</p>
+      <h2>6. Contact</h2>
+      <p>For privacy questions or compliance requests, email us at <a href="mailto:rbe.diego@gmail.com"><strong>rbe.diego@gmail.com</strong></a>.</p>
+    </main>
+  </div>
+</body>
+</html>
