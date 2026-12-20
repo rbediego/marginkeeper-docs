@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MarginKeeper — Help Center & Support</title>
+  <style>
+    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#eef5ff;color:#111827;line-height:1.65}
+    .wrap{max-width:860px;margin:28px auto;padding:0 18px}
+    .hero{background:linear-gradient(120deg,#0f3fa8,#1282a2);color:#fff;padding:24px 28px;border-radius:18px;display:flex;align-items:center;gap:16px}
+    .badge{width:46px;height:46px;border-radius:12px;background:#10b981;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+    .card{background:#fff;border-radius:16px;padding:28px;margin-top:18px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+    h1{margin:0;font-size:22px} h2{margin-top:0;font-size:18px;color:#0f3fa8}
+    .sub{opacity:.9;font-size:14px;margin-top:4px}
+    nav{margin-top:14px;display:flex;gap:12px;flex-wrap:wrap}
+    nav a{color:#0f3fa8;text-decoration:none;font-weight:600;background:#fff;padding:8px 14px;border-radius:999px;font-size:14px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="badge">MK</div>
+      <div>
+        <h1>MarginKeeper — Help Center &amp; Support</h1>
+        <div class="sub">Quick Setup Guide, FAQ &amp; Merchant Support · MarginKeeper Labs</div>
+      </div>
+    </header>
+    <nav>
+      <a href="index.html">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="support.html">Support &amp; FAQ</a>
+    </nav>
+    <section class="card">
+      <h2>3-Minute Quick Start</h2>
+      <ol>
+        <li><strong>Fill in Cost per item (COGS)</strong> on your products (or configure a fallback COGS % in <em>Rule Builder &amp; Costs</em>).</li>
+        <li>Open <strong>MarginKeeper → Dashboard</strong> and click <strong>Sync Variant COGS to Checkout</strong>.</li>
+        <li>Click <strong>Activate Checkout Guard Live</strong> to enable real-time protection across all store plans (Basic, Grow, Advanced &amp; Plus).</li>
+        <li>Open <strong>Collision Scanner</strong> to inspect any active promo combinations that risk negative net margin.</li>
+      </ol>
+    </section>
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+      <p><strong>Does MarginKeeper require Plus?</strong><br />No! Powered by native Functions, Checkout Guard and Auto-Cap Discounts work on Basic, Grow, Advanced, and Plus plans.</p>
+      <p><strong>What is the difference between Auto-Cap, Hard Block, and Shadow Mode?</strong><br /><em>Shadow Mode</em> monitors margin leaks silently without affecting shoppers. <em>Auto-Cap</em> smoothly trims promotional discounts to the exact safe dollar ceiling so checkouts still convert. <em>Hard Block</em> stops checkouts when stacked promo codes violate your minimum net margin floor.</p>
+      <p><strong>Will MarginKeeper slow down my storefront?</strong><br />Zero storefront scripts are injected. All margin calculations run natively in WebAssembly in under 5 milliseconds.</p>
+      <p><strong>Need direct support?</strong><br />Email <a href="mailto:rbe.diego@gmail.com"><strong>rbe.diego@gmail.com</strong></a> (typical response time: under 24 hours).</p>
+    </section>
+  </div>
+</body>
+</html>
